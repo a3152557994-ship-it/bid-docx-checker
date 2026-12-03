@@ -3,8 +3,15 @@
   "name": "io.github.a3152557994-ship-it/bid-docx-checker",
   "title": "BidGuard Pro: Tender & Contract .docx Compliance MCP",
   "description": "Zero-retention .docx bid, tender & contract compliance auditor with rubric check via MCP HTTP",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "websiteUrl": "https://a3152557994-ship-it.github.io/bid-docx-checker/",
+  "icons": [
+    {
+      "src": "https://a3152557994-ship-it.github.io/bid-docx-checker/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["256x256"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/a3152557994-ship-it/bid-docx-checker",
     "source": "github",
