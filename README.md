@@ -5,7 +5,7 @@
 - **在线离线可用官网（100% 免费全功能）**: [https://a3152557994-ship-it.github.io/bid-docx-checker/](https://a3152557994-ship-it.github.io/bid-docx-checker/)
 - **扣子 / 支付宝百宝箱 OpenAPI 接口**: `https://bidguard-pro-api.a3152557994.workers.dev/openapi.json`
 - **远程 Streamable HTTP MCP 入口**: `https://bidguard-pro-api.a3152557994.workers.dev/mcp`
-- **MCP 官方目录索引**：[Serverdex (#1 in Legal & Government)](https://serverdex.io/server/io-github-a3152557994-ship-it-bid-docx-checker) · [mcptry (Verified Listing)](https://mcptry.com/servers/io.github.a3152557994-ship-it/bid-docx-checker)
+- **MCP 官方目录索引**：[Serverdex (#1 in Legal & Government)](https://serverdex.io/server/io-github-a3152557994-ship-it-bid-docx-checker) · [![mcptry](https://mcptry.com/badge/io.github.a3152557994-ship-it/bid-docx-checker)](https://mcptry.com/servers/io.github.a3152557994-ship-it/bid-docx-checker)
 
 ## 七大一票否决废标雷区（全部免费免码开放）
 
